@@ -1,2 +1,2 @@
 # rcpizzaria
-Site oficial da R&amp;C Pizzaria
+Site oficial da R&C Pizzaria
